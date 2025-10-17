@@ -1,0 +1,243 @@
+.about-page {
+    min-height: 100vh;
+    padding-bottom: 50px;
+  }
+  
+  .about-header {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: #fff;
+    padding: 80px 20px;
+    text-align: center;
+  }
+  
+  .about-header h1 {
+    font-size: 3rem;
+    margin-bottom: 15px;
+  }
+  
+  .about-header p {
+    font-size: 1.3rem;
+  }
+  
+  .about-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    align-items: center;
+    margin: 80px 0;
+  }
+  
+  .about-section.reverse {
+    direction: rtl;
+  }
+  
+  .about-section.reverse > * {
+    direction: ltr;
+  }
+  
+  .about-content h2 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    color: #333;
+  }
+  
+  .about-content p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: #666;
+  }
+  
+  .about-image {
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  }
+  
+  .about-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+  }
+  
+  .about-image:hover img {
+    transform: scale(1.05);
+  }
+  
+  .stats-section {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    padding: 80px 20px;
+    border-radius: 20px;
+    margin: 80px 0;
+    text-align: center;
+  }
+  
+  .stats-section h2 {
+    color: #fff;
+    font-size: 2.5rem;
+    margin-bottom: 50px;
+  }
+  
+  .stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 30px;
+  }
+  
+  .stat-card {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 40px 20px;
+    border-radius: 15px;
+    backdrop-filter: blur(10px);
+    transition: all 0.3s ease;
+  }
+  
+  .stat-card:hover {
+    background: rgba(255, 255, 255, 0.2);
+    transform: translateY(-10px);
+  }
+  
+  .stat-card h3 {
+    font-size: 3rem;
+    color: #ffd700;
+    margin-bottom: 10px;
+  }
+  
+  .stat-card p {
+    font-size: 1.2rem;
+    color: #fff;
+  }
+  
+  .values-section {
+    margin: 80px 0;
+    text-align: center;
+  }
+  
+  .values-section h2 {
+    font-size: 2.5rem;
+    margin-bottom: 50px;
+    color: #333;
+  }
+  
+  .values-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+  }
+  
+  .value-card {
+    background: #f8f9fa;
+    padding: 40px 30px;
+    border-radius: 15px;
+    transition: all 0.3s ease;
+  }
+  
+  .value-card:hover {
+    background: #fff;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    transform: translateY(-10px);
+  }
+  
+  .value-icon {
+    font-size: 3rem;
+    margin-bottom: 20px;
+  }
+  
+  .value-card h3 {
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+    color: #667eea;
+  }
+  
+  .value-card p {
+    color: #666;
+    line-height: 1.6;
+  }
+  
+  .team-section {
+    margin: 80px 0;
+    text-align: center;
+  }
+  
+  .team-section h2 {
+    font-size: 2.5rem;
+    margin-bottom: 50px;
+    color: #333;
+  }
+  
+  .team-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 40px;
+  }
+  
+  .team-member {
+    text-align: center;
+  }
+  
+  .member-image {
+    width: 200px;
+    height: 200px;
+    margin: 0 auto 20px;
+    border-radius: 50%;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+  }
+  
+  .member-image:hover {
+    transform: scale(1.05);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+  }
+  
+  .member-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  
+  .team-member h3 {
+    font-size: 1.5rem;
+    margin-bottom: 5px;
+    color: #333;
+  }
+  
+  .member-role {
+    color: #667eea;
+    font-weight: bold;
+    margin-bottom: 10px;
+  }
+  
+  .member-bio {
+    color: #666;
+    line-height: 1.6;
+  }
+  
+  @media screen and (max-width: 968px) {
+    .about-header h1 {
+      font-size: 2rem;
+    }
+  
+    .about-section {
+      grid-template-columns: 1fr;
+      gap: 30px;
+      margin: 50px 0;
+    }
+  
+    .about-section.reverse {
+      direction: ltr;
+    }
+  
+    .about-content h2 {
+      font-size: 2rem;
+    }
+  
+    .stats-grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  
+    .values-grid,
+    .team-grid {
+      grid-template-columns: 1fr;
+    }
+  }
